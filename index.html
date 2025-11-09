@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Zainab - Portfolio</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Typed.js CDN -->
+    <script
+      src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"
+      defer
+    ></script>
+
+    <!-- Main JS (deferred) -->
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <nav>
+      <div class="brand">Zainab's Portfolio</div>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <!-- HOME -->
+      <section id="home" class="first">
+        <div class="leftSection">
+          <h1>
+            Hi! My name is
+            <span class="name-badge">Zainab Fatima</span>
+          </h1>
+          <p>
+            I build responsive, accessible interfaces using HTML, CSS,
+            JavaScript and React.
+          </p>
+          <div class="role-line">
+            I am a passionate <span id="element"></span>
+          </div>
+
+          <div class="buttons">
+            <a class="btn" id="downloadResume" href="Zainab-cv.pdf" download
+              >Download Resume</a
+            >
+            <a
+              class="btn"
+              href="https://github.com/itx-me-zaynabb"
+              target="_blank"
+              >Visit GitHub</a
+            >
+          </div>
+        </div>
+
+        <div class="rightSection">
+          <img src="logos/code.avif" alt="coding illustration" />
+        </div>
+      </section>
+
+      <hr />
+
+      <!-- ABOUT -->
+      <section id="about" class="secondSection">
+        <span class="grey">Who I am</span>
+        <h1>About Me</h1>
+        <p class="lead">
+          I’m a frontend developer who turns ideas into interactive web pages. I
+          focus on clean markup, responsive layouts, and small
+          performance-friendly JavaScript.
+        </p>
+      </section>
+
+      <hr />
+
+      <!-- SERVICES / EXPERIENCE -->
+      <section id="services" class="secondSection">
+        <span class="grey">What I have done so far</span>
+        <h1>Past Experience</h1>
+
+        <div class="line" aria-live="polite">
+          <div class="vertical">
+            <img class="image-top" src="logos/html logo.png" alt="HTML" />
+            <div class="vertical-title">HTML Developer</div>
+            <div class="vertical-desc">
+              Semantic, accessible HTML for responsive websites.
+            </div>
+          </div>
+
+          <div class="vertical">
+            <img class="image-top" src="logos/tailwind logo.png" alt="Tailwind" />
+            <div class="vertical-title">Tailwind CSS Developer</div>
+            <div class="vertical-desc">
+              Fast responsive UIs with utility-first classes.
+            </div>
+          </div>
+
+          <div class="vertical">
+            <img class="image-top" src="logos/JS logo.png" alt="JavaScript" />
+            <div class="vertical-title">JavaScript Developer</div>
+            <div class="vertical-desc">
+              Interactive behaviour using vanilla JS (ES6+).
+            </div>
+          </div>
+
+          <div class="vertical">
+            <img class="image-top" src="logos/react logo.png" alt="React" />
+            <div class="vertical-title">React.js Developer</div>
+            <div class="vertical-desc">
+              Component-based UIs and SPA fundamentals.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <hr />
+
+      <!-- CONTACT -->
+      <section id="contact" class="secondSection">
+        <span class="grey">Get in Touch</span>
+        <h1>Contact Me</h1>
+        <p class="lead">
+          Reach me on
+          <a href="https://github.com/itx-me-zaynabb" target="_blank">GitHub</a>
+          or
+          <a href="https://linkedin.com/in/itx-me-zaynabb" target="_blank"
+            >LinkedIn</a
+          >.
+        </p>
+      </section>
+    </main>
+
+    <!-- FOOTER with Projects -->
+    <footer>
+      <div class="footer">
+        <div class="sparkle" aria-hidden="true"></div>
+
+        <div class="footer-logo">Zainab's Projects</div>
+
+        <div class="footer-grid" role="list">
+          <button class="project-btn" data-project="todo">Todo List</button>
+          <button class="project-btn" data-project="music">Music Player</button>
+          <button class="project-btn" data-project="weather">
+            Weather App
+          </button>
+        
+
+        <div class="footer-rights">
+          © 2025 Zainab's Portfolio | All rights reserved
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal markup -->
+    <div id="modalBackdrop" class="modal-backdrop" aria-hidden="true">
+      <div
+        class="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle"
+      >
+        <button class="close" id="modalClose" aria-label="Close modal">
+          &times;
+        </button>
+        <h3 id="modalTitle">Project</h3>
+        <p id="modalDesc">Description</p>
+        <div style="margin-top: 12px; text-align: right">
+          <a id="modalDemo" href="#" target="_blank" class="demo-link"
+            >View Demo</a
+          >
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
